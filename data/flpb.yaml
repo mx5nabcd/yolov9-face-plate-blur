@@ -1,0 +1,8 @@
+# Relative to the upstream YOLOv9 checkout at <repository>/yolov9.
+path: ../data/flpb
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names: [face, license]

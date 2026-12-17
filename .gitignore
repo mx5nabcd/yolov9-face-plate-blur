@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local media, datasets and training artifacts
+/inputs/
+/outputs/
+/runs/
+/data/flpb/
+/yolov9/
+*.cache
+*.pt
+*.mp4
+*.avi
+*.mov
